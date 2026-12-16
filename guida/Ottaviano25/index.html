@@ -262,7 +262,7 @@ html,body{height:100%;font-family:'Jost',sans-serif;background:var(--bg);color:v
       <div class="hero-stats">
         <div class="hero-stat"><div class="stat-ico">🗝️</div><span class="stat-lbl" id="s-checkin-lbl">Check-in</span><div class="stat-val">16:00</div></div>
         <div class="hero-stat"><div class="stat-ico">🚪</div><span class="stat-lbl" id="s-checkout-lbl">Check-out</span><div class="stat-val">10:00</div></div>
-        <div class="hero-stat"><div class="stat-ico">👥</div><span class="stat-lbl" id="s-guests-lbl">Ospiti</span><div class="stat-val">6</div></div>
+        <div class="hero-stat"><div class="stat-ico">👥</div><span class="stat-lbl" id="s-guests-lbl">Ospiti</span><div class="stat-val">7</div></div>
         <div class="hero-stat" style="cursor:pointer" onclick="window.open('https://maps.google.com/?q=Via+Ottaviano+25+Roma','_blank')"><div class="stat-ico">🧭</div><span class="stat-lbl" id="s-maps-lbl">Naviga</span><div class="stat-val">Maps</div></div>
       </div>
     </div>
@@ -335,7 +335,7 @@ html,body{height:100%;font-family:'Jost',sans-serif;background:var(--bg);color:v
         <div class="t-card-label" id="lbl-times">Check-in &amp; Check-out</div>
         <div class="info-row"><span class="ir-label" id="lbl-ci">Check-in</span><span class="ir-value">dalle 16:00</span></div>
         <div class="info-row"><span class="ir-label" id="lbl-co">Check-out</span><span class="ir-value">entro le 10:00</span></div>
-        <div class="info-row"><span class="ir-label" id="lbl-guests">Ospiti massimi</span><span class="ir-value">6 persone</span></div>
+        <div class="info-row"><span class="ir-label" id="lbl-guests">Ospiti massimi</span><span class="ir-value" id="val-guests">7 persone</span></div>
         <div class="info-row"><span class="ir-label" id="lbl-addr">Indirizzo</span><span class="ir-value">Via Ottaviano 25, Roma 00192</span></div>
       </div>
 
@@ -350,7 +350,7 @@ html,body{height:100%;font-family:'Jost',sans-serif;background:var(--bg);color:v
 
       <div class="t-card">
         <div class="t-card-label" id="lbl-access">Come accedere</div>
-        <p id="txt-access">Suona al citofono: ti apriremo noi dall'interno.<br><br>Per entrare in appartamento riceverai un <strong>codice via WhatsApp o SMS</strong> prima del tuo arrivo. Per qualsiasi dubbio contattami direttamente.</p>
+        <p id="txt-access">Check-in autonomo dalle 16:00 con cassetta portachiavi. Prima dell'arrivo ti invieremo in privato le istruzioni e il codice per ritirare le chiavi.</p>
       </div>
 
       <div class="t-card">
@@ -570,7 +570,7 @@ var T = {
     'cb-lbl':'Contatta il tuo host','cb-btn-txt':'Chiama','cb-wa-txt':'WhatsApp',
     'ph-sog-eye':'Il tuo','ph-sog-title':'Soggiorno',
     'lbl-times':'Check-in & Check-out','lbl-ci':'Check-in','lbl-co':'Check-out','lbl-guests':'Ospiti massimi','lbl-addr':'Indirizzo',
-    'lbl-access':'Come accedere','txt-access':'Per accedere all&#39;appartamento usa il link che ti inviamo dopo averci inviato i tuoi documenti.',
+    'lbl-access':'Come accedere','txt-access':'Check-in autonomo dalle 16:00 con cassetta portachiavi. Prima dell&#39;arrivo ti invieremo in privato le istruzioni e il codice per ritirare le chiavi.','val-guests':'7 persone',
     'lbl-reach':'Come raggiungerci','txt-reach':'Siamo nel quartiere Prati, a pochi passi dalla basilica di San Pietro. La fermata metro più vicina è <strong>Ottaviano</strong> (Linea A), a 5 minuti a piedi da casa.','maps-reach-txt':'Apri su Google Maps',
     'lbl-parking':'Parcheggio','txt-parking':'Parcheggio disponibile nelle <strong>strade intorno alla struttura</strong>. Abbiamo inoltre una convenzione con il <strong>Parcheggio Vespasiano</strong> in Via Vespasiano — chiedici i dettagli!',
     'wifi-name-val':'FRITZ!Box5530TN','wifi-pwd-lbl':'Password','wifi-pwd':'71345723287556681766','wifi-tip':'📶 Segnale eccellente in tutta la struttura<br><br>📷 C&#39;è anche il <strong>QR code sul muro</strong> — inquadralo con la fotocamera per connetterti automaticamente!',
@@ -645,7 +645,7 @@ var T = {
     'cb-lbl':'Contact your host','cb-btn-txt':'Call','cb-wa-txt':'WhatsApp',
     'ph-sog-eye':'Your','ph-sog-title':'Stay',
     'lbl-times':'Check-in & Check-out','lbl-ci':'Check-in','lbl-co':'Check-out','lbl-guests':'Max guests','lbl-addr':'Address',
-    'lbl-access':'How to access','txt-access':'To access the apartment use the link we send you after you have sent us your documents.',
+    'lbl-access':'How to access','txt-access':'Self check-in from 16:00 with a key lockbox. Before your arrival we will privately send you the instructions and the code to collect the keys.','val-guests':'7 people',
     'lbl-reach':'How to reach us','txt-reach':'We are in the Prati neighbourhood, steps from St. Peter&#39;s Basilica. The nearest metro stop is <strong>Ottaviano</strong> (Line A), just 5 minutes on foot.','maps-reach-txt':'Open on Google Maps',
     'lbl-parking':'Parking','txt-parking':'Street parking is available <strong>around the property</strong>. We also have an arrangement with <strong>Parcheggio Vespasiano</strong> on Via Vespasiano — ask us for details!',
     'wifi-name-val':'FRITZ!Box5530TN','wifi-pwd-lbl':'Password','wifi-pwd':'71345723287556681766','wifi-tip':'📶 Excellent signal throughout the apartment<br><br>📷 There is also a <strong>QR code on the wall</strong> — scan it with your camera to connect automatically!',
